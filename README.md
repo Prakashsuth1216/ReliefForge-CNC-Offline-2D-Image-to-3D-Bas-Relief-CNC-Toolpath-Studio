@@ -2,16 +2,6 @@
 
 **ReliefForge CNC** is an offline-first desktop and mobile application for converting 2D images and depth maps into CNC-ready 3D bas-reliefs, 360° 3D sculpted cutouts, and machining toolpaths.
 
-## Screenshots
-
-| Startup Upload Studio | 3D Relief Preview (Brass PBR) |
-|---|---|
-| ![Startup Studio](docs/screenshots/01-startup-studio.png) | ![3D Relief Preview](docs/screenshots/02-3d-relief-brass.png) |
-
-| Depth Map Mode (16-bit Grayscale) | CNC Design Vault (588 Designs) |
-|---|---|
-| ![Depth Map Mode](docs/screenshots/03-depth-map-mode.png) | ![Design Vault](docs/screenshots/04-design-vault.png) |
-
 ## Key Features
 
 - **Image-to-Depth & 3D Relief Engine**
