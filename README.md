@@ -36,14 +36,3 @@
   - **Android** (`ReliefForge-CNC.apk`, automatic landscape mode)
 
 ## Running from Source
-
-```bash
-pip install PySide6
-python3 main.py
-```
-
-## Security & Privacy
-
-- Runs locally on `127.0.0.1` (ephemeral port) with no telemetry or cloud uploads.
-- User library assets remain local in `~/ReliefForge/Library` (or app-private storage on Android).
-- URL imports enforce `http(s)` and block private/loopback/link-local IP ranges.
