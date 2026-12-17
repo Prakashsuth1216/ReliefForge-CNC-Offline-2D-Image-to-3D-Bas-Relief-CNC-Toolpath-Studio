@@ -24,5 +24,3 @@
   - **Windows** (`ReliefForge-CNC.exe` / portable ZIP)
   - **Linux** (`ReliefForge-CNC-Linux` standalone executable or `python3 main.py`)
   - **Android** (`ReliefForge-CNC.apk`, automatic landscape mode)
-
-## Running from Source
